@@ -4,7 +4,7 @@ module enum_demo; // Start of the SystemVerilog module named enum_demo
   typedef enum logic [1:0] {
     IDLE  = 2'd0, // Named state IDLE with binary value 2'b00 (decimal 0)
     READ  = 2'd1, // Named state READ with binary value 2'b01 (decimal 1)
-    WRITE = 2'd2, // Named state WRITE with binary value 2'b10 (decimal 2)
+    WRITE = 2'd2, // Named state WRITE with binary value 2'b10 (decimal 2) 
     ERR   = 2'd3  // Named state ERR with binary value 2'b11 (decimal 3)
   } bus_op_e; // Name of the new enumerated type
 
