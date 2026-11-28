@@ -1,5 +1,5 @@
 module enum_demo; // Start of the SystemVerilog module named enum_demo
-
+ 
   // Define a named 2-bit 4-state enum type for bus operation modes
   typedef enum logic [1:0] {
     IDLE  = 2'd0, // Named state IDLE with binary value 2'b00 (decimal 0)
